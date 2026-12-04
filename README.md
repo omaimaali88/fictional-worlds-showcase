@@ -13,6 +13,5 @@ I love reading fantasy and dystopian books, so when I was learning HTML on **fre
 ## What I Practiced
 * Organizing a webpage using HTML5 tags (`<main>`, `<section>`, `<h1>`, `<h2>`)
 * Embedding YouTube videos with `<iframe>` and adding clear titles
-* Hosting a live website using GitHub Pages
 
 
