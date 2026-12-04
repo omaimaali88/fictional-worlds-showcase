@@ -1,17 +1,18 @@
 # Fictional Worlds Showcase
 
-A clean HTML webpage exploring the world-building behind three of my favorite fantasy and dystopian book series: **Caraval**, **Once Upon a Broken Heart**, and **Shatter Me**.
+A simple HTML webpage I built about the fictional worlds in three of my favorite book series: **Caraval**, **Once Upon a Broken Heart**, and **Shatter Me**.
 
-## Why I Built This
-As an passionate reader of fantasy and dystopian fiction, I wanted my early web development projects to reflect the stories that inspire me. I built this page while learning responsive web design through **freeCodeCamp**, focusing on clean page structure, accessible headings, and embedded media.
+## Why I Made This
+I love reading fantasy and dystopian books, so when I was learning HTML on **freeCodeCamp**, I wanted to build my project around stories I am actually obsessed with instead of random filler text. This page shares why these worlds pulled me in, along with short video summaries and trailers for each series.
 
-## Featured Book Series
-* **Caraval** by Stephanie Garber — A world of magical illusion where secrets and emotions act like currency.
-* **Once Upon a Broken Heart** by Stephanie Garber — A dark, whimsical fairy-tale realm ruled by Fates and dangerous bargains.
-* **Shatter Me** by Tahereh Mafi — A tense, crumbling dystopia shaped by rebellion and hidden powers.
+## Books Featured
+* **Caraval** by Stephanie Garber — A magical game where secrets and emotions act like money and nothing is what it seems.
+* **Once Upon a Broken Heart** by Stephanie Garber — A dark fairy-tale world ruled by Fates where every wish comes with a catch.
+* **Shatter Me** by Tahereh Mafi — A tense dystopian world controlled by a strict group called The Reestablishment.
 
 ## What I Practiced
-* Structuring content with meaningful HTML5 tags (`<main>`, `<section>`, `<h1>`, `<h2>`)
-* Embedding and titling video frames (`<iframe>`) for accessibility
-* Publishing and hosting a live website using GitHub Pages
+* Organizing a webpage using HTML5 tags (`<main>`, `<section>`, `<h1>`, `<h2>`)
+* Embedding YouTube videos with `<iframe>` and adding clear titles
+* Hosting a live website using GitHub Pages
+
 
